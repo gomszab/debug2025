@@ -1,0 +1,13 @@
+table, tr, td, th {
+    border: 1px black solid;
+    border-collapse: collapse;
+}
+
+tbody tr:nth-child(odd) {   /* Szándékosan nem raktam a thead-re!! */
+    background-color: green;
+    color: red;
+}
+
+tbody tr:hover {
+    background-color: yellow;
+}

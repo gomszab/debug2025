@@ -1,0 +1,21 @@
+table, th, td {
+    border: 1px black solid;
+    border-collapse: collapse;
+}
+
+table td:nth-last-child(3), table td:last-child{
+    background-color: blue;
+    color: white;
+}
+
+tbody tr:hover td{
+    background-color: yellow;
+}
+
+tbody tr:has(td[rowspan]):hover td {
+    background-color: yellow;
+}
+
+tbody tr:has(td[rowspan]):hover + tr td {
+    background-color: yellow;
+}

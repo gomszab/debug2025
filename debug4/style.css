@@ -1,0 +1,11 @@
+table, tbody, th, tr, td{
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+table tbody > tr:nth-child(odd){
+    background-color: green;
+    color: red;
+}
+table tbody > tr:hover{
+    background-color: yellow;
+}
